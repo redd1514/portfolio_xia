@@ -54,7 +54,7 @@ export default function App() {
         <div className="hero-copy">
           <p className="eyebrow hero-label"><span />Architecture portfolio</p>
           <h1 id="hero-title" aria-label="Xiannele Bermejo"><span className="name-line">Xiannele</span><em className="name-line">Bermejo<span>.</span></em></h1>
-          <p className="intro">Architecture graduate in Quezon City, exploring how people live in and move through built spaces.</p>
+          <p className="intro">Architecture student in Quezon City, exploring how people live in and move through built spaces.</p>
           <a className="primary-button" href="#projects" onClick={followNavLink}>
             <span>View selected work</span><span className="button-arrow" aria-hidden="true"><span>↓</span></span></a>
         </div>
@@ -65,7 +65,7 @@ export default function App() {
         <Render view={studies[2].views[2]} sizes="(max-width: 759px) 100vw, 45vw" /></div></figure>
         <div className="about-copy"><p className="eyebrow">About</p>
           <h2>Design at the<br/><em>human scale.</em></h2>
-          <p>I'm Xiannele Mykaela A. Bermejo, a BS Architecture graduate of the University of the East, Caloocan, and a draftsman in Valenzuela City. In the studio, I start with the site and the people who will use it.</p>
+          <p>I'm Xiannele Mykaela A. Bermejo. I study architecture at the University of the East, Caloocan, and work as a draftsman in Valenzuela City. In the studio, I start with the site and the people who will use it.</p>
           <p>I'm drawn to Japanese architecture and sustainable design strategies. I study users at the scale of the community and of the individual, then plan spaces around how they will be used: how someone approaches a building, where daylight enters, and how a room accommodates everyday routines. Drawing and 3D modelling help me test those decisions.</p>
           <SkillSet />
         </div>

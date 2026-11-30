@@ -79,7 +79,7 @@ export const experience: Entry[] = [
     ],
   },
   {
-    kind: 'Education', period: '2026', title: 'BS in Architecture',
+    kind: 'Education', period: '2022 – Present', title: 'BS in Architecture',
     org: 'University of the East · Caloocan',
     text: 'Coursework in Architectural Design, Building Technology, Building Utilities, History of Architecture, and Professional Practice.',
   },
