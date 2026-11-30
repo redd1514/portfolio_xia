@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.local
+
+# Owner-supplied originals stay local. The site serves reviewed copies from public/.
+/info/
+/incoming/*
+!/incoming/README.md
+!/incoming/project-template.md

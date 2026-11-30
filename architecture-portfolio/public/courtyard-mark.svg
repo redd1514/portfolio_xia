@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Courtyard pavilion</title>
+  <style>
+    :root { color: #974c32; --return-wall: #53362c; --entry-wall: #794431; }
+    @media (prefers-color-scheme: dark) {
+      :root { color: #f3d1ae; --return-wall: #ce9975; --entry-wall: #e8b58c; }
+    }
+  </style>
+  <g id="pavilion">
+    <path fill="currentColor" fill-rule="evenodd"
+      d="M2 20 36 3 62 16 28 33Z M18 20 35 11.5 46 17 29 25.5Z"/>
+    <path fill="var(--return-wall, currentColor)"
+      d="M7 26 15 30 15 44 27 50 27 60 7 50Z"/>
+    <path fill="var(--entry-wall, currentColor)"
+      d="M31 35 57 22 57 46 50 49.5 50 34 38 40 38 55.5 31 59Z"/>
+  </g>
+</svg>

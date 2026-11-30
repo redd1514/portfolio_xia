@@ -1,0 +1,9 @@
+{
+  "name": "portfolio-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix architecture-portfolio run dev --",
+    "build": "npm --prefix architecture-portfolio run build --",
+    "preview": "npm --prefix architecture-portfolio run preview --"
+  }
+}
